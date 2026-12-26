@@ -165,13 +165,6 @@
 
   /* NETWORK */
   /* OFFICES */
-  .offices{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:40px;max-width:640px}
-  @media(max-width:600px){.offices{grid-template-columns:1fr}}
-  .office{border:1px solid var(--line);border-radius:14px;padding:24px 26px;background:linear-gradient(160deg,rgba(255,31,46,.07),rgba(160,18,70,.03));transition:transform .3s,border-color .3s}
-  .office:hover{transform:translateY(-5px);border-color:var(--red-soft)}
-  .office .ok{font-size:.7rem;letter-spacing:.24em;text-transform:uppercase;color:var(--red-soft);font-weight:600}
-  .office .on{font-family:var(--display);font-weight:600;font-size:1.7rem;margin-top:8px;line-height:1.1}
-  .office .oc{font-size:.84rem;color:var(--muted);margin-top:6px}
   .hubs-label{margin-top:52px;font-size:.72rem;letter-spacing:.26em;text-transform:uppercase;color:var(--muted);font-weight:600}
   .hubs-label + .net-hubs{margin-top:16px}
 
@@ -202,6 +195,8 @@
 
   footer{border-top:1px solid var(--line);padding:38px 0;color:var(--muted);font-size:.8rem}
   .foot-row{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px}
+  .foot-offices{display:flex;flex-wrap:wrap;gap:6px 26px;margin-top:26px;padding-top:20px;border-top:1px solid var(--line);font-size:.7rem;letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
+  .foot-offices b{color:var(--red-soft);font-weight:600}
   .foot-row .brand .wordmark{font-size:1.1rem}
   .foot-row .brand img{height:32px;width:32px}
 
@@ -396,12 +391,8 @@
   <div class="wrap">
     <div class="reveal">
       <div class="eyebrow">Global Network</div>
-      <h2 class="h2">Swiss offices, global reach</h2>
-      <p class="sub">Our offices are based in Switzerland. Around the world, our hubs are where we run deals and work alongside our partners — connecting founders with capital and innovation at scale.</p>
-    </div>
-    <div class="offices reveal">
-      <div class="office"><div class="ok">Primary Office</div><div class="on">Zürich</div><div class="oc">Switzerland</div></div>
-      <div class="office"><div class="ok">Office</div><div class="on">Zug</div><div class="oc">Switzerland</div></div>
+      <h2 class="h2">Connecting founders with capital and innovation hubs worldwide</h2>
+      <p class="sub">Delivering the insight and reach to scale across continents.</p>
     </div>
     <div class="hubs-label reveal">Global hubs · where we operate deals and partners</div>
     <div class="net-hubs reveal">
@@ -480,6 +471,7 @@
     </div>
     <div>© 2026 LIFE3 — Accelerating the Future of Deep Tech</div>
   </div>
+  <div class="wrap foot-offices"><span>Offices · <b>Zürich</b> · <b>Zug</b>, Switzerland</span><span>Global presence</span></div>
 </footer>
 
 <script>
